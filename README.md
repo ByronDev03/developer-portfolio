@@ -3,6 +3,16 @@
 Portafolio moderno y adaptable para desarrolladores, enfocado en una interfaz y experiencia de usuario limpias, animaciones interactivas y experiencias frontend de alta calidad.
 Este proyecto fue creado para mostrar mis habilidades como desarrollador frontend mediante una interfaz visualmente pulida con diseños adaptables, interacciones animadas y principios modernos de diseño web.
 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lenguaje-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Lenguaje JavaScript" />
+  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 y CSS3" />
+  <img src="https://img.shields.io/badge/Recursos-Bootstrap%20Icons-7952b3?logo=bootstrap&logoColor=white" alt="Recursos Bootstrap Icons" />
+  <img src="https://img.shields.io/badge/Control%20de%20versiones-Git-f05032?logo=git&logoColor=white" alt="Control de versiones Git" />
+  <img src="https://img.shields.io/badge/Contenido-Portafolio%20Frontend-6f42c1" alt="Contenido Portafolio Frontend" />
+  <img src="https://img.shields.io/badge/Despliegue-Vercel-000000?logo=vercel&logoColor=white" alt="Despliegue en Vercel" />
+</p>
+
 ---
 
 ## Características
