@@ -1,26 +1,26 @@
-<h1 align="center">Frontend Developer Portfolio</h1>
+<h1 align="center">Portafolio de desarrollador frontend</h1>
 
-Modern and responsive developer portfolio focused on clean UI/UX, interactive animations and premium frontend experiences.
-This project was built to showcase my skills as a frontend developer through a visually polished interface with responsive layouts, animated interactions and modern web design principles.
-
----
-
-## Features
-- Responsive modern layout
-- Mobile sidebar navigation menu
-- Smooth scroll navigation
-- Scroll reveal animations
-- Interactive hover effects
-- Animated project cards
-- Dynamic overlay effects
-- Tech stack badges
-- Contact & social media section
-- Dark minimal UI design
-- Optimized for desktop and mobile devices
+Portafolio moderno y adaptable para desarrolladores, enfocado en una interfaz y experiencia de usuario limpias, animaciones interactivas y experiencias frontend de alta calidad.
+Este proyecto fue creado para mostrar mis habilidades como desarrollador frontend mediante una interfaz visualmente pulida con diseños adaptables, interacciones animadas y principios modernos de diseño web.
 
 ---
 
-## Technologies Used
+## Características
+- Diseño moderno y adaptable
+- Menú de navegación lateral para dispositivos móviles
+- Navegación con desplazamiento suave
+- Animaciones que aparecen al desplazarse
+- Efectos interactivos al pasar el cursor
+- Tarjetas de proyectos animadas
+- Efectos de superposición dinámicos
+- Insignias de tecnologías
+- Sección de contacto y redes sociales
+- Diseño visual minimalista y oscuro
+- Optimizado para computadoras de escritorio y dispositivos móviles
+
+---
+
+## Tecnologías utilizadas
 - HTML5
 - CSS3
 - JavaScript
@@ -29,35 +29,35 @@ This project was built to showcase my skills as a frontend developer through a v
 
 ---
 
-## Preview
+## Vista previa
 
 <div align="center">
-  <img src="assets/.png" width="600" alt="Developer Portfolio"/>
+  <img src="assets/.png" width="600" alt="Portafolio de desarrollador"/>
 </div>
 
 ---
 
-## Live Demo
+## Demostración en vivo
 https://byron-frontend.vercel.app/
 
 ---
 
-## Project Structure
+## Estructura del proyecto
 
 ```bash
 /developer-portfolio
 │
-├── assets/        # Icons and resources
-├── index.html     # Main structure
-├── styles.css     # Portfolio styling
-├── main.js        # Portfolio logic
-├── README.md      # Project documentation
-└── LICENSE        # Legal usage rules
+├── assets/        # Iconos y recursos
+├── index.html     # Estructura principal
+├── styles.css     # Estilos del portafolio
+├── main.js        # Lógica del portafolio
+├── README.md      # Documentación del proyecto
+└── LICENSE        # Reglas de uso legal
 ``` 
 
 ---
 
-## Main Developer Stack
+## Stack principal de desarrollo
 - HTML5
 - CSS3
 - JavaScript
@@ -68,69 +68,69 @@ https://byron-frontend.vercel.app/
 
 ---
 
-## UI/UX Highlights
-- Dark premium visual identity
-- Smooth hover transitions
-- Glow effects
-- Responsive mobile-first design
-- Sidebar mobile navigation
-- Interactive capability cards
-- Animated social media buttons
-- Modern project showcase overlays
+## Aspectos destacados de UI/UX
+- Identidad visual oscura y de alta calidad
+- Transiciones suaves al pasar el cursor
+- Efectos de brillo
+- Diseño adaptable con enfoque en dispositivos móviles
+- Navegación lateral para dispositivos móviles
+- Tarjetas de capacidades interactivas
+- Botones de redes sociales animados
+- Superposiciones modernas para mostrar proyectos
 
 ---
 
-## Main Functionalities
-**Responsive Navigation**
-- Mobile sidebar menu
-- Animated menu items
-- Active section highlighting
+## Funcionalidades principales
+**Navegación adaptable**
+- Menú lateral para dispositivos móviles
+- Elementos de menú animados
+- Resaltado de la sección activa
 
-**Scroll Reveal System**<br>
-Custom JavaScript-based reveal animations using:
-- opacity transitions
-- blur effects
-- translate animations
-- stagger delays
+**Sistema de aparición al desplazarse**<br>
+Animaciones personalizadas de aparición basadas en JavaScript que utilizan:
+- transiciones de opacidad
+- efectos de desenfoque
+- animaciones de traslación
+- retrasos escalonados
 
-**Interactive Project Cards**
-- Image zoom effects
-- Hover overlays
-- Dynamic shadows
-- Smooth transitions
-
----
-
-## Responsive Design
-**The portfolio is fully responsive and optimized for:**
-- Desktop
-- Tablet
-- Mobile devices
+**Tarjetas de proyectos interactivas**
+- Efectos de acercamiento de imágenes
+- Superposiciones al pasar el cursor
+- Sombras dinámicas
+- Transiciones suaves
 
 ---
 
-# Getting Started
+## Diseño adaptable
+**El portafolio es totalmente adaptable y está optimizado para:**
+- Computadoras de escritorio
+- Tabletas
+- Dispositivos móviles
 
-Clone the repository:
+---
+
+# Para comenzar
+
+Clona el repositorio:
 
 ```bash
 git clone https://github.com/ByronDev03/developer-portfolio.git
 ```
 
-Open the project folder:
+Abre la carpeta del proyecto:
 
 ```bash
 cd developer-portfolio
 ```
 
-Then simply open `index.html` in your browser.
+Luego, simplemente abre `index.html` en tu navegador.
 
 ---
 
-## License
-This project is open source and available under the MIT License.
+## Licencia
+Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
 
 ---
 
-## Author
-*Developed by Byron Jorge Ortega Cuenca*
+## Autor
+*Desarrollado por Byron Jorge Ortega Cuenca*
